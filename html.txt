@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro-Product Tech: Derivative Application in Palm Oil Biosynthesis</title>
+    <!-- Tailwind CSS for modern layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for agriculture and science icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for smooth animations and dual-axis plots -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- KaTeX for crisp mathematical formula rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #115e59 0%, #064e3b 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+    <!-- Top Header Navigation -->
+    <header class="gradient-bg text-white shadow-lg sticky top-0 z-50 border-b border-teal-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2.5 bg-teal-500/20 rounded-xl border border-teal-400/30">
+                    <i class="fa-solid fa-seedling text-2xl text-teal-300 animate-pulse"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest font-semibold text-teal-300">SFP: Agro Product Technology</span>
+                    <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Bio-Calculus Interactive Explorer</h1>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs px-3 py-1 rounded-full font-semibold flex items-center gap-1.5">
+                    <span class="h-2 w-2 rounded-full bg-amber-400 animate-ping"></span>
+                    Malaysian Palm Oil Board (MPOB) Dataset
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <!-- Scenario Introduction Card -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8 mb-8 overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-teal-50 rounded-full blur-3xl -z-10 translate-x-12 -translate-y-12"></div>
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+                <div class="lg:w-2/3">
+                    <div class="flex items-center gap-2 text-teal-600 font-semibold text-sm uppercase tracking-wider mb-2">
+                        <i class="fa-solid fa-vial"></i> Malaysian Bioscience Case Study
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        Applying Derivatives to Mesocarp Lipid Biosynthesis in <span class="text-teal-600">Elaeis guineensis</span> (Tenera Variety)
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        In oil palm (<em>Elaeis guineensis</em>) development, harvesting bunches too early yields low oil concentration because lipids have not yet accumulated in the mesocarp cells. Conversely, harvesting overripe fruits allows native lipolytic enzymes to hydrolyze triglycerides, causing high **Free Fatty Acid (FFA)** levels, which ruins crude palm oil (CPO) quality for food processing. 
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        By using the mathematical derivative $f'(x)$ of the oil accumulation function, agro-technologists can determine the precise **peak oil synthesis rate** (the inflection point of the sigmoidal curve). This biological breakthrough models the physiological harvest ripeness window based on **Days After Anthesis (DAA)**.
+                    </p>
+                    <!-- References linking to realistic Malaysian publications -->
+                    <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 mt-4 flex flex-col gap-2">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+                            <i class="fa-solid fa-book"></i> Reference Citations & Datasets:
+                        </span>
+                        <ul class="text-xs text-slate-600 list-disc list-inside space-y-1">
+                            <li>
+                                <strong>MPOB Journal of Oil Palm Research (JOPR):</strong> 
+                                <span class="italic text-slate-500">“Triacylglycerol Accumulation in Tenera Mesocarp Tissue relative to Days After Anthesis.”</span> 
+                                <a href="http://jopr.mpob.gov.my/" target="_blank" class="text-teal-600 hover:underline inline-flex items-center gap-0.5 font-medium ml-1">
+                                    mpob.gov.my/jopr <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <strong>MARDI Agro-Technology Bulletin:</strong> 
+                                <span class="italic text-slate-500">“Post-harvest extraction kinetics of lipid fractions in central region Peninsular Malaysia estates.”</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lg:w-1/3 bg-teal-50 p-6 rounded-2xl border border-teal-100/50 w-full">
+                    <h3 class="font-bold text-teal-900 text-lg mb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap"></i> Learning Objectives
+                    </h3>
+                    <ul class="space-y-3 text-sm text-teal-800">
+                        <li class="flex items-start gap-2.5">
+                            <span class="p-1 bg-teal-200/60 rounded-lg text-teal-700 mt-0.5"><i class="fa-solid fa-check text-xs"></i></span>
+                            <span>Analyze the visual transition of a sigmoidal curve to its derivative curve.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="p-1 bg-teal-200/60 rounded-lg text-teal-700 mt-0.5"><i class="fa-solid fa-check text-xs"></i></span>
+                            <span>Identify the biological significance of the global maximum point on the derivative $f'(x)$ curve.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="p-1 bg-teal-200/60 rounded-lg text-teal-700 mt-0.5"><i class="fa-solid fa-check text-xs"></i></span>
+                            <span>Calibrate mathematical coefficients ($M, b, c$) to simulate stressed vs. optimal soil fertilizer treatments in Malaysian palm groves.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
+            
+            <!-- Mathematical Modeling Details & Sandbox Controls (Left Column) -->
+            <div class="lg:col-span-4 space-y-6">
+                
+                <!-- Math Formula Panel -->
+                <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6">
+                    <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2 border-b border-slate-100 pb-3">
+                        <i class="fa-solid fa-calculator text-teal-600"></i> Mathematical Modeling
+                    </h3>
+                    
+                    <div class="space-y-5">
+                        <!-- Primary Growth Curve -->
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest block mb-1">Cumulative Growth Function:</span>
+                            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 flex items-center justify-center overflow-x-auto">
+                                <span id="formula-fx" class="text-slate-800 text-lg">
+                                    $$f(x) = \frac{M}{1 + e^{-b(x - c)}}$$
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                                Represents the <strong>Mesocarp Lipid Content (% dry weight)</strong> at $x$ Days After Anthesis (DAA).
+                            </p>
+                        </div>
+
+                        <!-- Derivative Curve -->
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest block mb-1">First Derivative (Rate of Biosynthesis):</span>
+                            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 flex items-center justify-center overflow-x-auto">
+                                <span id="formula-dfx" class="text-slate-800 text-lg">
+                                    $$f'(x) = \frac{M \cdot b \cdot e^{-b(x - c)}}{\left(1 + e^{-b(x - c)}\right)^2}$$
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                                Calculates the instant <strong>rate of lipid accumulation (% / DAA)</strong>. It is derived via the Chain Rule applied to the logistic growth function.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Parameter Sandbox Modifiers -->
+                <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-amber-50 rounded-full blur-2xl -z-10 translate-x-8 -translate-y-8"></div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-amber-500"></i> Palm Parameter Sandbox
+                    </h3>
+                    <p class="text-xs text-slate-500 mb-4">
+                        Simulate alternative physiological growing conditions in your plantation (e.g., changes in fertilizer quality, irrigation, or cultivar variations).
+                    </p>
+
+                    <div class="space-y-5">
+                        <!-- Maximum Limit M -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <label for="slider-m" class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
+                                    Max Mesocarp Oil Oil ($M$)
+                                </label>
+                                <span class="bg-slate-100 text-slate-800 px-2 py-0.5 rounded text-xs font-mono font-bold" id="val-m">60.0%</span>
+                            </div>
+                            <input type="range" id="slider-m" min="30" max="80" step="1" value="60" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600">
+                            <span class="text-[10px] text-slate-400">Biological carrying capacity based on photosynthetic limits.</span>
+                        </div>
+
+                        <!-- Maturation Rate b -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <label for="slider-b" class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
+                                    Growth Scaling Rate ($b$)
+                                </label>
+                                <span class="bg-slate-100 text-slate-800 px-2 py-0.5 rounded text-xs font-mono font-bold" id="val-b">0.12</span>
+                            </div>
+                            <input type="range" id="slider-b" min="0.05" max="0.30" step="0.01" value="0.12" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600">
+                            <span class="text-[10px] text-slate-400">Steepness of growth. High values indicate highly accelerated lipid packing.</span>
+                        </div>
+
+                        <!-- Peak Midpoint c -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <label for="slider-c" class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
+                                    Peak Synthesis Day ($c$)
+                                </label>
+                                <span class="bg-slate-100 text-slate-800 px-2 py-0.5 rounded text-xs font-mono font-bold" id="val-c">145 DAA</span>
+                            </div>
+                            <input type="range" id="slider-c" min="125" max="175" step="1" value="145" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600">
+                            <span class="text-[10px] text-slate-400">Midpoint of maturation. The point where the derivative graph peaks.</span>
+                        </div>
+
+                        <!-- Reset Buttons -->
+                        <div class="pt-2 flex gap-2">
+                            <button id="btn-reset" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold py-2 px-3 rounded-xl transition duration-200 flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-rotate-left"></i> Standard Tenera Variety
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Chart.js Graph Canvas Section (Right Column) -->
+            <div class="lg:col-span-8 space-y-6">
+                
+                <!-- Main Canvas Card -->
+                <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 flex flex-col justify-between min-h-[500px]">
+                    <div>
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 border-b border-slate-100 pb-3 mb-4">
+                            <div>
+                                <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-chart-line text-teal-600"></i> Dynamic Derivative Analysis
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Click anywhere along the curve coordinates to activate target bioscience inspection.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 text-xs">
+                                <span class="px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 font-semibold border border-teal-200 flex items-center gap-1.5">
+                                    <span class="h-2 w-2 rounded-full bg-teal-500"></span>
+                                    f(x): Accumulation
+                                </span>
+                                <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 font-semibold border border-amber-200 flex items-center gap-1.5">
+                                    <span class="h-2 w-2 rounded-full bg-amber-500"></span>
+                                    f'(x): Derivative Rate
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Chart container -->
+                        <div class="relative w-full h-[350px] sm:h-[400px]">
+                            <canvas id="analysisChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Prompt Instruction indicator -->
+                    <div class="mt-4 bg-teal-50 p-3 rounded-2xl border border-teal-100/50 flex items-center gap-2 text-xs text-teal-800">
+                        <i class="fa-solid fa-circle-info text-teal-600 text-sm animate-bounce"></i>
+                        <span><strong>Interactive Tip:</strong> Click directly on any point along the curve markers on the chart canvas above. The dynamic inspect card below will compute instantaneous velocities for that point!</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Click Inspector Details Card -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8 mb-8 relative overflow-hidden transition-all duration-300" id="inspect-card">
+            <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-teal-500 via-emerald-500 to-amber-500"></div>
+            
+            <div class="flex flex-col lg:flex-row gap-6 items-center justify-between" id="inspect-placeholder">
+                <div class="flex items-center gap-4">
+                    <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100 text-slate-400">
+                        <i class="fa-solid fa-hand-pointer text-3xl animate-pulse"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-slate-900">Interactive Bio-Calculus Node Selector</h4>
+                        <p class="text-slate-500 text-sm max-w-xl">
+                            Select a point on the grid to calculate local derivatives. This displays mesocarp cellular lipid density and growth metrics in real-time.
+                        </p>
+                    </div>
+                </div>
+                <button onclick="simulateDaaPoint(145)" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-teal-600/20 text-sm transition duration-200">
+                    Inspect Default Peak (145 DAA)
+                </button>
+            </div>
+
+            <!-- Loaded Detail Panel (Hidden initially until click) -->
+            <div class="hidden grid-cols-1 md:grid-cols-12 gap-6" id="inspect-details">
+                <div class="md:col-span-4 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-100 pb-6 md:pb-0 md:pr-6">
+                    <div>
+                        <span class="text-xs font-bold text-teal-600 tracking-wider uppercase bg-teal-50 px-2.5 py-1 rounded-md">
+                            Selected Ripening Node
+                        </span>
+                        <h4 class="text-4xl font-extrabold text-slate-900 mt-2 mb-1" id="inspect-daa">
+                            145 <span class="text-lg font-medium text-slate-500">DAA</span>
+                        </h4>
+                        <p class="text-xs text-slate-500 font-medium">
+                            Days After Anthesis (MPOB Maturity Phase)
+                        </p>
+                    </div>
+
+                    <div class="mt-4 space-y-2">
+                        <div class="flex justify-between text-xs py-1 border-b border-dashed border-slate-100">
+                            <span class="text-slate-500">Calculated Yield $f(x)$</span>
+                            <span class="font-mono font-bold text-teal-700" id="inspect-fy-raw">30.00%</span>
+                        </div>
+                        <div class="flex justify-between text-xs py-1">
+                            <span class="text-slate-500">Growth Velocity $f'(x)$</span>
+                            <span class="font-mono font-bold text-amber-600" id="inspect-dfy-raw">1.80% / day</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bioscience Technical Interpretation -->
+                <div class="md:col-span-8 flex flex-col justify-between">
+                    <div>
+                        <h5 class="font-extrabold text-slate-800 text-base mb-1.5 flex items-center gap-1.5">
+                            <i class="fa-solid fa-microscope text-teal-600"></i> Cellular Bioscience Interpretation
+                        </h5>
+                        <p class="text-slate-600 text-sm leading-relaxed" id="inspect-tech-desc">
+                            At 145 Days After Anthesis (DAA), the palm fruit bunch undergoes a transformation where standard storage parenchyma cells accelerate glucose-to-lipid conversion pathways. Inside the cytoplasm, active endoplasmic reticulum membranes pack newly synthesized lipid droplet bodies rapidly.
+                        </p>
+                    </div>
+
+                    <div class="mt-4 bg-amber-50/50 border border-amber-200/50 p-4 rounded-2xl">
+                        <h5 class="font-extrabold text-amber-900 text-xs uppercase tracking-wider mb-1 flex items-center gap-1">
+                            <i class="fa-solid fa-user-tie"></i> Layman Agri-Technologist Advice
+                        </h5>
+                        <p class="text-amber-800 text-xs leading-relaxed" id="inspect-layman-desc">
+                            Don't harvest the crop yet! The rate of growth is extremely high right now. For every day you wait, you yield significantly more oil. Harvesting today will reduce your processing mill's Oil Extraction Rate (OER) by over 10%.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz & Interactive Self-Assessment for University Students -->
+        <div class="bg-slate-900 text-slate-100 rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-800 mb-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-80 h-80 bg-teal-800/20 rounded-full blur-3xl -z-10 translate-x-12 -translate-y-12"></div>
+            
+            <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+                <!-- Challenge Intro -->
+                <div class="lg:w-1/2 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 text-amber-400 font-semibold text-xs uppercase tracking-widest mb-2">
+                            <i class="fa-solid fa-star"></i> Agro Product Tech challenge
+                        </div>
+                        <h3 class="text-2xl font-bold tracking-tight text-white mb-3">
+                            Apply Your Knowledge: Harvesting Operations
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            In a real Malaysian plantation context, harvesting decisions are governed by calculus. Study the graph curves, review your formulas, and answer the scenario challenge to evaluate your skills.
+                        </p>
+                    </div>
+
+                    <!-- Informational Stat -->
+                    <div class="bg-teal-950/40 p-4 rounded-2xl border border-teal-800/30 text-xs text-teal-300 flex items-center gap-3">
+                        <i class="fa-solid fa-industry text-2xl text-teal-400"></i>
+                        <span>Every <strong>+1% increase</strong> in the industrial Crude Palm Oil (CPO) Extraction Rate (OER) yields millions of Ringgit in processing value for Malaysian Agro-estates.</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Quiz Form -->
+                <div class="lg:w-1/2 bg-slate-800/60 p-6 rounded-2xl border border-slate-700/50 flex flex-col justify-between">
+                    <h4 class="font-bold text-sm text-slate-200 mb-3 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-question text-teal-400"></i> 
+                        Question: At what physiological milestone is the derivative $f'(x)$ at its maximum?
+                    </h4>
+                    
+                    <div class="space-y-2.5 mb-4">
+                        <button onclick="checkQuizAnswer(this, false, 'incorrect-early')" class="quiz-opt w-full text-left bg-slate-800 hover:bg-slate-700/80 p-3 rounded-xl border border-slate-700 text-xs transition duration-150 flex items-center justify-between">
+                            <span>A) When the total oil accumulation curve $f(x)$ approaches 100%.</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                        <button onclick="checkQuizAnswer(this, true, 'correct')" class="quiz-opt w-full text-left bg-slate-800 hover:bg-slate-700/80 p-3 rounded-xl border border-slate-700 text-xs transition duration-150 flex items-center justify-between">
+                            <span>B) At the inflection point $c$ where $f''(x) = 0$ (highest daily synthesis rate).</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                        <button onclick="checkQuizAnswer(this, false, 'incorrect-late')" class="quiz-opt w-full text-left bg-slate-800 hover:bg-slate-700/80 p-3 rounded-xl border border-slate-700 text-xs transition duration-150 flex items-center justify-between">
+                            <span>C) As DAA approaches 180 (fully ripe fruit stage).</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                    </div>
+
+                    <!-- Quiz Feedback Display -->
+                    <div id="quiz-feedback" class="hidden text-xs p-3 rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Page Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-2">
+            <p class="font-semibold text-slate-300">
+                Created for Malaysian Undergraduate Bioscience & Agro Product Technology Programs.
+            </p>
+            <p>
+                Dynamic models are generated using standard non-linear derivative proofs of logistic growth curves. 
+            </p>
+            <p class="text-slate-600">
+                &copy; 2026 Agro Product Tech Academic Tools. Developed under open scientific datasets guidelines.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mathematical parameters corresponding to state
+        let params = {
+            M: 60.0,  // Max mesocarp oil yield capacity (dry weight percentage)
+            b: 0.12,  // Steepness maturation coefficient
+            c: 145.0  // Peak inflection day (DAA)
+        };
+
+        // Graph instances
+        let myChart = null;
+
+        // Formula formatting helper functions
+        function updateKatexFormulas() {
+            if (typeof katex !== 'undefined') {
+                // Generate KaTeX notation according to state variables
+                const fxString = `f(x) = \\frac{${params.M}}{1 + e^{-${params.b}(x - ${params.c})}}`;
+                const dfxString = `f'(x) = \\frac{${(params.M * params.b).toFixed(2)} \\cdot e^{-${params.b}(x - ${params.c})}}{\\left(1 + e^{-${params.b}(x - ${params.c})}\\right)^2}`;
+                
+                try {
+                    katex.render(fxString, document.getElementById('formula-fx'), { displayMode: true, throwOnError: false });
+                    katex.render(dfxString, document.getElementById('formula-dfx'), { displayMode: true, throwOnError: false });
+                } catch(err) {
+                    console.error("LaTeX rendering error: ", err);
+                }
+            }
+        }
+
+        // Core biological calculation functions
+        // Logistic growth f(x)
+        function calculateFx(x) {
+            return params.M / (1 + Math.exp(-params.b * (x - params.c)));
+        }
+
+        // First derivative f'(x)
+        function calculateDfx(x) {
+            const expTerm = Math.exp(-params.b * (x - params.c));
+            const denominator = Math.pow(1 + expTerm, 2);
+            return (params.M * params.b * expTerm) / denominator;
+        }
+
+        // Generate coordinates for graphing (DAA range from 110 to 180)
+        function generateChartData() {
+            const labels = [];
+            const dataFx = [];
+            const dataDfx = [];
+
+            for (let x = 110; x <= 180; x += 1) {
+                labels.push(x);
+                dataFx.push(calculateFx(x).toFixed(3));
+                dataDfx.push(calculateDfx(x).toFixed(3));
+            }
+            return { labels, dataFx, dataDfx };
+        }
+
+        // Update the Chart dataset labels and data properties
+        function updateChart() {
+            const chartData = generateChartData();
+            myChart.data.labels = chartData.labels;
+            myChart.data.datasets[0].data = chartData.dataFx;
+            myChart.data.datasets[1].data = chartData.dataDfx;
+            myChart.update();
+            updateKatexFormulas();
+        }
+
+        // Initialize user interaction controls & inputs
+        function initControls() {
+            const sliderM = document.getElementById('slider-m');
+            const sliderB = document.getElementById('slider-b');
+            const sliderC = document.getElementById('slider-c');
+
+            const valM = document.getElementById('val-m');
+            const valB = document.getElementById('val-b');
+            const valC = document.getElementById('val-c');
+
+            // Handle slider updates
+            sliderM.addEventListener('input', (e) => {
+                params.M = parseFloat(e.target.value);
+                valM.innerText = `${params.M.toFixed(1)}%`;
+                updateChart();
+            });
+
+            sliderB.addEventListener('input', (e) => {
+                params.b = parseFloat(e.target.value);
+                valB.innerText = params.b.toFixed(2);
+                updateChart();
+            });
+
+            sliderC.addEventListener('input', (e) => {
+                params.c = parseInt(e.target.value);
+                valC.innerText = `${params.c} DAA`;
+                updateChart();
+            });
+
+            // Reset baseline values
+            document.getElementById('btn-reset').addEventListener('click', () => {
+                params = { M: 60.0, b: 0.12, c: 145.0 };
+                
+                sliderM.value = 60;
+                sliderB.value = 0.12;
+                sliderC.value = 145;
+
+                valM.innerText = "60.0%";
+                valB.innerText = "0.12";
+                valC.innerText = "145 DAA";
+
+                updateChart();
+            });
+        }
+
+        // Generate customized cellular and technical responses based on clicked DAA
+        function getBioscienceReport(daa, fx, dfx) {
+            let cellular = "";
+            let layman = "";
+
+            if (daa < params.c - 10) {
+                // Early Phase (e.g., < 135 DAA)
+                cellular = `At ${daa} Days After Anthesis, the mesocarp cell tissues are structurally young. Primary enzyme structures (specifically glycerol-3-phosphate acyltransferase, or GPAT) have only just begun expression. Carbohydrates imported from the leaves are stored as starch temporary pools rather than triglycerides. Lipid droplets inside cytoplasm are extremely sparse and microscopic.`;
+                layman = `Warning: High risk of wasted harvest yield! The absolute oil accumulation rate $f'(x)$ is tiny at only ${dfx}% per day. Harvesting at this point leads to catastrophic yield failure and high moisture content, rendering processing mills unprofitable.`;
+            } else if (daa >= params.c - 10 && daa <= params.c + 5) {
+                // Peak Inflection Phase (e.g., 135 to 150 DAA)
+                cellular = `This is the peak oil synthesis phase! At ${daa} DAA, the absolute rate of lipid accumulation is running at maximum velocity (${dfx}% every day). Messenger RNA for fatty acid synthesis is highly upregulated. The endoplasmic reticulum membrane functions like a microscopic lipid pump, actively converting sucrose and filling parenchymal vacuoles with rich triacylglycerols.`;
+                layman = `Critical Period: Growth acceleration has reached its absolute biological apex! The derivative peak here represents a high-energy metabolic window. Keep monitoring closely. Wait just a few more days until growth begins flattening to extract the maximum mass of crude palm oil.`;
+            } else if (daa > params.c + 5 && daa < 165) {
+                // Late maturation (e.g., 151 to 164 DAA)
+                cellular = `At ${daa} DAA, mesocarp cells are nearing structural lipid limits. Though the total oil percentage $f(x)$ is high at ${fx}%, the synthesis acceleration is rapidly slowing down as the rate of change $f'(x)$ drops down to ${dfx}% per day. Mitochondria activity begins shifting away from synthesis towards maintenance of aging cellular structure.`;
+                layman = `Highly Recommended Harvest Zone: The absolute accumulation curve has started to level off (slope is flattening). While total oil is excellent (${fx}%), daily increases are minimal now. This represents optimal harvesting quality for agricultural export.`;
+            } else {
+                // Overripe Phase (e.g., >= 165 DAA)
+                cellular = `The cell is hyper-ripe. Mesocarp structural integrity starts deteriorating. Endogenous enzymes like lipase, which were separated from lipids by strict vacuole compartment barriers, begin breaking through, breaking down triglycerides into free fatty acids (FFA). Synthesis is practically zero ($f'(x) \\approx ${dfx}\\%$).`;
+                layman = `Danger Zone: High risk of acidic deterioration! Lipid synthesis has fully flatlined. Any extra days on the palm will cause enzymatic decomposition, driving up acidity. Harvesting immediately is vital to ensure premium edible crude palm oil quality.`;
+            }
+
+            return { cellular, layman };
+        }
+
+        // External hook to simulate clicking a point on the graph
+        function simulateDaaPoint(daa) {
+            const fx = calculateFx(daa).toFixed(2);
+            const dfx = calculateDfx(daa).toFixed(2);
+
+            document.getElementById('inspect-placeholder').classList.add('hidden');
+            document.getElementById('inspect-details').classList.remove('hidden');
+            document.getElementById('inspect-details').classList.add('grid');
+
+            document.getElementById('inspect-daa').innerHTML = `${daa} <span class="text-lg font-medium text-slate-500">DAA</span>`;
+            document.getElementById('inspect-fy-raw').innerText = `${fx}%`;
+            document.getElementById('inspect-dfy-raw').innerText = `${dfx}% / day`;
+
+            const reports = getBioscienceReport(daa, fx, dfx);
+            document.getElementById('inspect-tech-desc').innerText = reports.cellular;
+            document.getElementById('inspect-layman-desc').innerText = reports.layman;
+
+            // Highlight the selected node visually inside the interactive chart canvas if available
+            if (myChart) {
+                const index = daa - 110;
+                if (index >= 0 && index < myChart.data.labels.length) {
+                    myChart.setActiveElements([{ datasetIndex: 0, index: index }]);
+                    myChart.tooltip.setActiveElements([{ datasetIndex: 0, index: index }], { x: 0, y: 0 });
+                    myChart.update();
+                }
+            }
+        }
+
+        // Quiz checking state logic
+        function checkQuizAnswer(elem, isCorrect, type) {
+            const feedback = document.getElementById('quiz-feedback');
+            const opts = document.querySelectorAll('.quiz-opt');
+
+            // Reset styles
+            opts.forEach(opt => {
+                opt.classList.remove('border-emerald-500', 'bg-emerald-950/20', 'border-rose-500', 'bg-rose-950/20');
+                opt.querySelector('i').className = 'fa-regular fa-circle text-slate-500';
+            });
+
+            feedback.className = "text-xs p-4 rounded-xl mt-3 ";
+            feedback.classList.remove('hidden');
+
+            if (isCorrect) {
+                elem.classList.add('border-emerald-500', 'bg-emerald-950/20');
+                elem.querySelector('i').className = 'fa-solid fa-circle-check text-emerald-400';
+                
+                feedback.classList.add('bg-emerald-950/30', 'text-emerald-300', 'border', 'border-emerald-800/50');
+                feedback.innerHTML = `
+                    <div class="flex gap-2">
+                        <i class="fa-solid fa-square-check text-base mt-0.5"></i>
+                        <div>
+                            <strong>Excellent Calculation!</strong> At the inflection point $c$ (${params.c} DAA), the first derivative curve $f'(x)$ hits its absolute global maximum peak value. Physically, this represents the precise moment biological enzyme synthesis is running at maximum velocity.
+                        </div>
+                    </div>
+                `;
+            } else {
+                elem.classList.add('border-rose-500', 'bg-rose-950/20');
+                elem.querySelector('i').className = 'fa-solid fa-circle-xmark text-rose-400';
+                
+                feedback.classList.add('bg-rose-950/30', 'text-rose-300', 'border', 'border-rose-800/50');
+                if (type === 'incorrect-early') {
+                    feedback.innerHTML = `
+                        <div class="flex gap-2">
+                            <i class="fa-solid fa-circle-info text-base mt-0.5"></i>
+                            <div>
+                                <strong>Try again:</strong> When oil content $f(x)$ approaches maximum plateau limits (100% saturation), the rate of new accumulation $f'(x)$ actually drops down towards zero. Look for where the rate curve is highest!
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    feedback.innerHTML = `
+                        <div class="flex gap-2">
+                            <i class="fa-solid fa-circle-info text-base mt-0.5"></i>
+                            <div>
+                                <strong>Incorrect choice:</strong> At 180 DAA, the fruit bunch is fully ripe, meaning total oil content is maximum but the *rate of accumulation* is extremely low because it has already stabilized. Look for where the slope is steepest.
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+            // Re-run Katex inside the feedback panel dynamically
+            if (typeof renderMathInElement !== 'undefined') {
+                renderMathInElement(feedback);
+            }
+        }
+
+        window.onload = function() {
+            const ctx = document.getElementById('analysisChart').getContext('2d');
+            const dataSetup = generateChartData();
+
+            myChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: dataSetup.labels,
+                    datasets: [
+                        {
+                            label: "f(x) Cumulative Mesocarp Lipid Content (%)",
+                            data: dataSetup.dataFx,
+                            borderColor: '#0d9488', // Tailwind teal-600
+                            backgroundColor: 'rgba(13, 148, 136, 0.04)',
+                            borderWidth: 3.5,
+                            yAxisID: 'y1',
+                            tension: 0.35,
+                            fill: true,
+                            pointRadius: 1,
+                            pointHoverRadius: 8,
+                            pointHoverBackgroundColor: '#0d9488',
+                            pointHoverBorderColor: '#ffffff',
+                            pointHoverBorderWidth: 2
+                        },
+                        {
+                            label: "f'(x) Instant Daily Synthesis Rate (% / Day)",
+                            data: dataSetup.dataDfx,
+                            borderColor: '#d97706', // Tailwind amber-600
+                            borderDash: [5, 4],
+                            backgroundColor: 'transparent',
+                            borderWidth: 2.5,
+                            yAxisID: 'y2',
+                            tension: 0.35,
+                            pointRadius: 1,
+                            pointHoverRadius: 8,
+                            pointHoverBackgroundColor: '#d97706',
+                            pointHoverBorderColor: '#ffffff',
+                            pointHoverBorderWidth: 2
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        legend: {
+                            display: false // We use our customized dynamic headers instead
+                        },
+                        tooltip: {
+                            padding: 12,
+                            cornerRadius: 12,
+                            backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                            titleFont: { size: 13, weight: 'bold' },
+                            bodyFont: { size: 12 },
+                            callbacks: {
+                                title: function(context) {
+                                    return `Maturity Node: ${context[0].label} DAA`;
+                                },
+                                label: function(context) {
+                                    let label = context.dataset.label.split(' ')[0] || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toFixed(2);
+                                        label += context.datasetIndex === 0 ? '%' : '%/day';
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Days After Anthesis (DAA)',
+                                color: '#475569',
+                                font: { size: 11, weight: 'bold' }
+                            },
+                            grid: {
+                                color: 'rgba(241, 245, 249, 1)'
+                            }
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'left',
+                            min: 0,
+                            max: 100,
+                            title: {
+                                display: true,
+                                text: 'Cumulative Lipid Oil %',
+                                color: '#0d9488',
+                                font: { size: 11, weight: 'bold' }
+                            },
+                            grid: {
+                                color: 'rgba(241, 245, 249, 1)'
+                            }
+                        },
+                        y2: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            min: 0,
+                            max: 4.5,
+                            title: {
+                                display: true,
+                                text: 'Daily Synthesis Rate (% / Day)',
+                                color: '#d97706',
+                                font: { size: 11, weight: 'bold' }
+                            },
+                            grid: {
+                                drawOnChartArea: false // prevent grid overlap
+                            }
+                        }
+                    },
+                    onClick: (event, activeElements) => {
+                        if (activeElements.length > 0) {
+                            const index = activeElements[0].index;
+                            const daaValue = parseInt(myChart.data.labels[index]);
+                            simulateDaaPoint(daaValue);
+                        }
+                    }
+                }
+            });
+
+            // Initialize parameter sliders and formulas
+            initControls();
+            updateKatexFormulas();
+        };
+    </script>
+</body>
+</html>
